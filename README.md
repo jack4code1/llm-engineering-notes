@@ -6,6 +6,7 @@
 
 1. [Qwen4 架构与推理要点](papers/qwen4.md) · MoE、PLE、GDN、QSA、门控残差与投机解码
 2. [本体与知识图谱](notes/ontology.md) · 从节点告警回溯作业分配，区分逻辑推理与故障归因
+3. [Palantir Foundry 与 AIP](notes/palantir-aip.md) · 对象查询、函数与受控操作
 
 ## 第一阶段路线
 
