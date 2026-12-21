@@ -1,0 +1,15 @@
+# 大模型工程学习笔记
+
+从模型配置估算资源需求，再通过论文消融和推理系统分析验证判断。[学习交接](progress/current.md) · [首课：参数口径](notes/qwen4-memory.md)
+
+## 第一阶段路线
+
+2026-12-21 核查。博客按发布日期标识，网页内容可能更新。
+
+|资料|精读顺序|略读|
+|---|---|---|
+|[Hugging Face · Qwen 4](https://huggingface.co/blog/qwen4) · 2026-12-04|参数与量化预算 → MoE 路由 → 逐层 N-gram 嵌入 → 混合注意力与缓存 → 门控残差 → 多词元预测|榜单、云部署、强化学习示例|
+|[Qwen3.8-Next 论文](https://arxiv.org/abs/2608.30320v1) · v1，2026-08-31|对照标准 Transformer 推导 Gated DeltaNet 和 Qwen Sparse Attention，读消融、训练稳定性与计算预算，逐项对照 Qwen4|逐项榜单及重复实验设置|
+|[vLLM 分离式推理](https://vllm-project.github.io/2026/09/29/disaggregated-serving-guide.html) · 2026-09-29，示例要求 v0.31.0 起|预填充与解码争用 → KV 缓存传输成本 → CPU 工作拆分，延伸比较张量、流水线和专家并行|启动命令与集群配置|
+
+阶段自测目标是解释给定模型能否装下、每步访问什么，以及什么流量下拆分服务值得付出通信成本。
