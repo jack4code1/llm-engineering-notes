@@ -4,9 +4,9 @@
 
 ## 本体与领域模型专题
 
-**[四模块复习图册 · 25 张 Mermaid 图](notes/ontology-atlas.md)** · [领域模型训练路线](notes/domain-model.md)
+**[五模块精华与自测](notes/ontology-review.md)** · [30 张 Mermaid 图](notes/ontology-atlas.md) · [六个回放用例](code/replay_allocation.py)
 
-快速复习先看图 01、07、14、19，依次回顾建模、工具调用、证据选择和时间回放。
+GPU 在 10:02 告警，10:05 换给另一个作业。10:08 开始排查时，怎样找到当时的作业？从这个问题出发，串起业务建模、工具调用、检索、训练与验收。
 
 ## 阅读笔记
 
@@ -15,6 +15,7 @@
 3. [Palantir Foundry 与 AIP](notes/palantir-aip.md) · 对象查询、函数与受控操作
 4. [RAG、GraphRAG 与本体查询](notes/graphrag.md) · 故障证据、检索路径与选型评测
 5. [算力本体平台设计](notes/compute-ontology.md) · GPU 告警回溯、分配历史与操作验收
+6. [领域模型研发路线](notes/domain-model.md) · 继续预训练、监督微调、LoRA、偏好优化与部署验收
 
 ## 第一阶段路线
 
