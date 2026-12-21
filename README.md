@@ -2,6 +2,12 @@
 
 从模型配置估算资源需求，再通过论文消融和推理系统分析验证判断。[学习交接](progress/current.md) · [首课：参数口径](notes/qwen4-memory.md)
 
+## 本体与领域模型专题
+
+**[四模块复习图册 · 25 张 Mermaid 图](notes/ontology-atlas.md)** · [领域模型训练路线](notes/domain-model.md)
+
+快速复习先看图 01、07、14、19，依次回顾建模、工具调用、证据选择和时间回放。
+
 ## 阅读笔记
 
 1. [Qwen4 架构与推理要点](papers/qwen4.md) · MoE、PLE、GDN、QSA、门控残差与投机解码
